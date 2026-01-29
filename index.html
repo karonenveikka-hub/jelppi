@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jokilaakson Jelppi Oy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- YLÄPALKKI -->
+  <header class="topbar" id="ylapalkki">
+    <div class="topbar__inner">
+      <a class="topbar__logo" href="#etusivu">Jokilaakson Jelppi</a>
+
+      <nav class="topbar__nav" aria-label="Päävalikko">
+        <a href="#valitse-tilanne">Tilanteet</a>
+        <a href="#palvelut">Palvelut</a>
+        <a href="#meista">Meistä</a>
+        <a href="#galleria">Kuvia</a>
+        <a href="#yhteystiedot">Yhteystiedot</a>
+      </nav>
+
+      <a class="topbar__cta" href="tel:+358403797039">📞 24h päivystys</a>
+    </div>
+  </header>
+  <!-- HERO (etusivu) -->
+  <section class="hero" id="etusivu">
+    <!--
+      Lisää nämä kuvat projektiin (esim. /assets/):
+      - assets/hero.jpg (taustakuva)
+      - assets/avainlippu.png
+      - assets/luotettava-kumppani.png
+      - assets/valtti.png
+    -->
+    <img class="hero__bg" src="photos/jelppi.png" alt="" aria-hidden="true" />
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+      <div class="hero__text">
+        <h1>Kiinteistöhuolto, vesivahingot ja asbestityöt –<br><span>Jämsänjokilaaksossa.</span></h1>
+        <p class="hero__sub">Rehellistä suomalaista työtä vuodesta 2004. Sopimusasiakkaille 24/7 päivystys.</p>
+      </div>
+
+      <div class="hero__badges" aria-label="Luottamustekijät">
+        <img class="hero__badge" src="photos/jelpp7.png" alt="Avainlippu" loading="lazy" />
+        <img class="hero__badge" src="photos/jelppi5.png" alt="Luotettava Kumppani" loading="lazy" />
+        <img class="hero__badge" src="photos/jelppi6.png" alt="VALTTI-kortit" loading="lazy" />
+      </div>
+
+      <div class="hero__ctas" aria-label="Pikatoiminnot">
+        <a class="cta cta--danger" href="tel:+358403797039" aria-label="Soita päivystykseen 040 379 7039">
+          <span class="cta__icon" aria-hidden="true">📞</span>
+          <span class="cta__title">24h päivystys (hätätilanteet)</span>
+          <span class="cta__meta">Soita 040 379 7039</span>
+        </a>
+
+        <div class="hero__ctasRow">
+          <a class="cta cta--light" href="#vikailmoitus" aria-label="Siirry vikailmoituslomakkeeseen">
+            <span class="cta__icon" aria-hidden="true">📋</span>
+            <span class="cta__title">Tee vikailmoitus</span>
+            <span class="cta__meta">Lomake / ohje</span>
+          </a>
+
+          <a class="cta cta--warn" href="#tarjous" aria-label="Siirry tarjouspyyntölomakkeeseen">
+            <span class="cta__icon" aria-hidden="true">✉️</span>
+            <span class="cta__title">Pyydä tarjous</span>
+            <span class="cta__meta">Yhteydenottolomake</span>
+          </a>
+        </div>
+      </div>
+
+      <p class="hero__note">Päivystys on tarkoitettu hätätilanteisiin (esim. vesivuodot, oven avaukset). Muissa asioissa tee vikailmoitus tai pyydä tarjous.</p>
+    </div>
+
+</section>
+
+  <!-- VALITSE TILANNE -->
+  <section class="situation" id="valitse-tilanne">
+    <div class="situation__inner">
+      <h2 class="situation__title">Valitse tilanne</h2>
+
+      <div class="situation__grid">
+        <!-- 1) Hätätilanne -->
+        <article class="sCard sCard--red">
+          <div class="sCard__media" aria-hidden="true">
+            <img class="sCard__img" src="photos/jelppikuva1.png" alt="" loading="lazy" />
+          </div>
+          <div class="sCard__top">Hätätilanne</div>
+          <div class="sCard__bottom">
+            <p class="sCard__lead">Soita päivystykseen 24/7</p>
+            <a class="sCard__btn" href="tel:+358403797039" aria-label="Soita päivystykseen 040 379 7039">040 379 7039</a>
+          </div>
+        </article>
+
+        <!-- 2) Vikailmoitus (Sopimusasiakas) -->
+        <article class="sCard sCard--blue">
+          <div class="sCard__media" aria-hidden="true">
+            <img class="sCard__img" src="photos/jelppikuva2.png" alt="" loading="lazy" />
+          </div>
+          <div class="sCard__top">Vikailmoitus <span class="sCard__topSmall">(Sopimusasiakas)</span></div>
+          <div class="sCard__bottom">
+            <p class="sCard__lead">Nopein reitti työn alle</p>
+            <a class="sCard__btn" href="#vikailmoitus" aria-label="Siirry tekemään vikailmoitus">Tee vikailmoitus <span aria-hidden="true">›</span></a>
+          </div>
+        </article>
+
+        <!-- 3) Tarjouspyyntö / Uusi sopimus -->
+        <article class="sCard sCard--green">
+          <div class="sCard__media" aria-hidden="true">
+            <img class="sCard__img" src="photos/jelppikuva3.png" alt="" loading="lazy" />
+          </div>
+          <div class="sCard__top">Tarjouspyyntö / Uusi sopimus</div>
+          <div class="sCard__bottom">
+            <p class="sCard__lead">Taloyhtiö / Liikekiinteistö / Yksityinen <span aria-hidden="true">›</span></p>
+            <a class="sCard__btn" href="#tarjous" aria-label="Siirry pyytämään tarjous">Pyydä tarjous <span aria-hidden="true">›</span></a>
+          </div>
+        </article>
+
+        <!-- 4) Asbesti / Kartoitus -->
+        <article class="sCard sCard--orange">
+          <div class="sCard__media" aria-hidden="true">
+            <img class="sCard__img" src="photos/jelppikuva4.png" alt="" loading="lazy" />
+          </div>
+          <div class="sCard__top">Asbesti / Kartoitus</div>
+          <div class="sCard__bottom">
+            <p class="sCard__lead">Ennen 1994 rakennettu?</p>
+            <a class="sCard__btn" href="#asbestikartoitus" aria-label="Siirry asbestikartoitukseen">Asbestikartoitus <span aria-hidden="true">›</span></a>
+          </div>
+        </article>
+      </div>
+
+      <p class="situation__note">Vinkki: Jos kyseessä on vesivuoto, hajuhaitta tai muu äkillinen vahinko, soita päivystykseen heti.</p>
+    </div>
+  </section>
+
+  <!-- PALVELUT -->
+  <section class="services" id="palvelut">
+    <div class="services__inner">
+      <header class="services__head">
+        <div class="services__intro">
+          <h2 class="services__title">Palvelut</h2>
+          <p class="services__sub">Valitse palvelu — saat lisätiedot yhdellä klikkauksella.</p>
+          <div class="services__chips" aria-label="Pikavalinnat">
+            <a class="chip" href="#kiinteistohuolto"><span aria-hidden="true">🏠</span> Kiinteistöhuolto</a>
+            <a class="chip" href="#vesivahingot"><span aria-hidden="true">💧</span> Vesivahingot</a>
+            <a class="chip" href="#asbestityot"><span aria-hidden="true">⚠️</span> Asbesti</a>
+          </div>
+        </div>
+
+        <aside class="services__featured" aria-label="Pikakuvaukset">
+          <div class="feat">
+            <div class="feat__kicker">Yleisin tilanne</div>
+            <div class="feat__title">Vesivahinko?</div>
+            <p class="feat__desc">Purku, kuivatus ja jälleenrakennus — nopeasti ja siististi. Jos epäilet vahinkoa, soita päivystykseen.</p>
+            <div class="feat__actions">
+              <a class="featBtn featBtn--dark" href="tel:+358403797039">Soita päivystykseen</a>
+              <a class="featBtn" href="#tarjous">Pyydä tarjous</a>
+            </div>
+          </div>
+        </aside>
+      </header>
+
+      <div class="services__rule" aria-hidden="true"></div>
+
+      <nav class="services__list" aria-label="Palvelulista">
+        <a class="sRow" href="#kiinteistohuolto">
+          <span class="sRow__icon" aria-hidden="true">🏠</span>
+          <span class="sRow__main">
+            <span class="sRow__title">Kiinteistöhuolto</span>
+            <span class="sRow__desc">Ulkoalueet, pienkorjaukset, valvonta ja päivystys sopimusasiakkaille.</span>
+          </span>
+          <span class="sRow__arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="sRow" href="#vesivahingot">
+          <span class="sRow__icon" aria-hidden="true">💧</span>
+          <span class="sRow__main">
+            <span class="sRow__title">Vesivahinkotyöt</span>
+            <span class="sRow__desc">Purku, kuivatus, desinfiointi ja jälleenrakennus — tehokkaasti.</span>
+          </span>
+          <span class="sRow__arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="sRow" href="#asbestityot">
+          <span class="sRow__icon" aria-hidden="true">⚠️</span>
+          <span class="sRow__main">
+            <span class="sRow__title">Asbestityöt</span>
+            <span class="sRow__desc">Kartoitukset ja luvanvaraiset purut turvallisesti (ennen 1994 kohteet).</span>
+          </span>
+          <span class="sRow__arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="sRow" href="#saneeraustyot">
+          <span class="sRow__icon" aria-hidden="true">🛠️</span>
+          <span class="sRow__main">
+            <span class="sRow__title">Saneeraustyöt</span>
+            <span class="sRow__desc">Huoneistoremontit, kylpyhuoneet ja korjaukset lattiasta kattoon.</span>
+          </span>
+          <span class="sRow__arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="sRow" href="#sahkotyot">
+          <span class="sRow__icon" aria-hidden="true">⚡</span>
+          <span class="sRow__main">
+            <span class="sRow__title">Sähkötyöt</span>
+            <span class="sRow__desc">Saneerauskohteet, vianhaut ja yksittäiset vaihtotyöt.</span>
+          </span>
+          <span class="sRow__arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="sRow" href="#kylmalaitetyot">
+          <span class="sRow__icon" aria-hidden="true">❄️</span>
+          <span class="sRow__main">
+            <span class="sRow__title">Kylmälaitetyöt</span>
+            <span class="sRow__desc">Huollot, vuototarkistukset ja raportointi säädösten mukaan.</span>
+          </span>
+          <span class="sRow__arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="sRow" href="#ilmalampopumput">
+          <span class="sRow__icon" aria-hidden="true">🌡️</span>
+          <span class="sRow__main">
+            <span class="sRow__title">Ilmalämpöpumput</span>
+            <span class="sRow__desc">Asennus, huolto ja korjaus — kaikki merkit.</span>
+          </span>
+          <span class="sRow__arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </div>
+  </section>
+
+<!-- MEISTÄ -->
+<section class="aboutProof" id="meista">
+  <div class="aboutProof__inner">
+
+    <header class="aboutProof__intro">
+      <h2 class="aboutProof__title">Meistä</h2>
+      <p class="aboutProof__lead">
+        Olemme paikallinen kiinteistöhuollon ja korjausrakentamisen toimija Jämsänjokilaaksossa.
+        Toimintaamme ohjaa nopea reagointi, selkeä viestintä ja siisti lopputulos.
+        Palvelemme taloyhtiöitä, yrityksiä ja yksityisiä – erityisesti silloin, kun tilanne vaatii nopeaa toimintaa.
+      </p>
+      <a class="aboutProof__cta" href="#yritys">
+        Lue lisää meistä →
+      </a>
+    </header>
+
+    <div class="aboutProof__rule"></div>
+
+    <div class="aboutProof__stats">
+
+      <article class="statCard">
+        <div class="statCard__top">
+          <div class="statCard__icon">⭐</div>
+          <div>
+            <div class="statCard__kicker">Asiakaspalaute</div>
+            <div class="statCard__big">
+              <span class="statNum" data-from="0" data-to="1000" data-suffix="+">0</span>
+            </div>
+          </div>
+        </div>
+        <p class="statCard__desc">
+          Tyytyväistä asiakasta Jämsänjokilaaksossa.
+        </p>
+      </article>
+
+      <article class="statCard">
+        <div class="statCard__top">
+          <div class="statCard__icon">📅</div>
+          <div>
+            <div class="statCard__kicker">Kokemus</div>
+            <div class="statCard__big">
+              <span class="statNum" data-from="0" data-to="22" data-suffix="+">0</span>
+            </div>
+          </div>
+        </div>
+        <p class="statCard__desc">
+          Vuotta kokemusta kiinteistöhuollosta ja korjausrakentamisesta.
+        </p>
+      </article>
+
+      <article class="statCard">
+        <div class="statCard__top">
+          <div class="statCard__icon">🤝</div>
+          <div>
+            <div class="statCard__kicker">Suosittelu</div>
+            <div class="statCard__big">
+              <span class="statNum" data-from="0" data-to="98" data-suffix="%">0</span>
+            </div>
+          </div>
+        </div>
+        <p class="statCard__desc">
+          Asiakkaista suosittelee Jelppiä eteenpäin.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+  <!-- GALLERIA -->
+  <section class="gallery" id="galleria">
+    <div class="gallery__inner">
+      <h2 class="gallery__title">Kuvia työmailta ja kalustosta</h2>
+      <div class="gallery__rule" aria-hidden="true"></div>
+
+      <div class="gallery__grid" aria-label="Kuvagalleria (poimintoja)">
+        <figure class="gItem" aria-hidden="true">
+          <img class="gItem__img" src="photos/galleria-1.png" alt="" loading="lazy" />
+        </figure>
+        <figure class="gItem" aria-hidden="true">
+          <img class="gItem__img" src="photos/galleria-2.png" alt="" loading="lazy" />
+        </figure>
+        <figure class="gItem" aria-hidden="true">
+          <img class="gItem__img" src="photos/galleria-3.png" alt="" loading="lazy" />
+        </figure>
+        <figure class="gItem" aria-hidden="true">
+          <img class="gItem__img" src="photos/galleria-4.png" alt="" loading="lazy" />
+        </figure>
+        <figure class="gItem" aria-hidden="true">
+          <img class="gItem__img" src="photos/galleria-5.png" alt="" loading="lazy" />
+        </figure>
+        <figure class="gItem" aria-hidden="true">
+          <img class="gItem__img" src="photos/galleria-6.png" alt="" loading="lazy" />
+        </figure>
+      </div>
+
+      <a class="gallery__cta" href="#koko-galleria" aria-label="Katso koko galleria">Katso koko galleria</a>
+    </div>
+</section>
+
+  <!-- YHTEYSTIEDOT + LOMAKE -->
+  <section class="contact" id="yhteystiedot">
+    <div class="contact__inner">
+      <h2 class="contact__title">Yhteystiedot</h2>
+      <div class="contact__rule" aria-hidden="true"></div>
+
+      <div class="contact__grid">
+        <!-- Vasen: tiedot -->
+        <div class="contactInfo">
+          <div class="cLine">
+            <div class="cLine__kicker">Hätä / vikailmoitukset:</div>
+            <a class="cLine__row" href="tel:+358403797039" aria-label="Soita 040 379 7039">
+              <span class="cLine__icon" aria-hidden="true">📞</span>
+              <span class="cLine__main">040 379 7039</span>
+            </a>
+          </div>
+
+          <div class="cDivider" aria-hidden="true"></div>
+
+          <div class="cLine">
+            <div class="cLine__kicker">Toimitusjohtaja:</div>
+            <div class="cLine__name">Jarkko Ahlholm</div>
+            <a class="cLine__row" href="tel:+358408770980" aria-label="Soita 040 877 0980">
+              <span class="cLine__icon" aria-hidden="true">📞</span>
+              <span class="cLine__main">040 877 0980</span>
+            </a>
+          </div>
+
+          <div class="cDivider" aria-hidden="true"></div>
+
+          <div class="cLine">
+            <div class="cLine__kicker">Sähkö &amp; kylmä:</div>
+            <div class="cLine__name">Marko Järvinen</div>
+            <a class="cLine__row" href="tel:+358401874069" aria-label="Soita 040 187 4069">
+              <span class="cLine__icon" aria-hidden="true">⚡</span>
+              <span class="cLine__main">040 187 4069</span>
+            </a>
+          </div>
+
+          <div class="cDivider" aria-hidden="true"></div>
+
+          <div class="cMini">
+            <div class="cMini__title">Lomake</div>
+            <p class="cMini__text">Ota yhteyttä helposti — vastaamme pian.</p>
+            <a class="cMini__link" href="#yhteystiedot">Hätätilanteet hiljaisina yönä <span aria-hidden="true">›</span></a>
+            <a class="cMini__link" href="#yhteystiedot">Ohjeet ja yhteystiedot <span aria-hidden="true">›</span></a>
+          </div>
+        </div>
+
+        <!-- Oikea: lomake -->
+        <form class="contactForm" id="tarjous" action="#" method="post" aria-label="Yhteydenottolomake">
+          <div class="contactForm__head">
+            <div class="contactForm__title">Lähetä meille viesti</div>
+            <div class="contactForm__sub">Ota yhteyttä lomakkeella ja vastaamme pian.</div>
+          </div>
+
+          <div class="fGrid">
+            <label class="fField">
+              <span class="fLabel">Nimi</span>
+              <input class="fInput" type="text" name="nimi" placeholder="Nimi" autocomplete="name" required />
+            </label>
+
+            <label class="fField">
+              <span class="fLabel">Yritys</span>
+              <input class="fInput" type="text" name="yritys" placeholder="Yritys" autocomplete="organization" />
+            </label>
+
+            <label class="fField">
+              <span class="fLabel">Puhelin</span>
+              <input class="fInput" type="tel" name="puhelin" placeholder="Puhelin" autocomplete="tel" />
+            </label>
+
+            <label class="fField">
+              <span class="fLabel">Sähköposti</span>
+              <input class="fInput" type="email" name="sahkoposti" placeholder="Sähköposti" autocomplete="email" required />
+            </label>
+
+            <label class="fField fField--full">
+              <span class="fLabel">Aihe</span>
+              <select class="fInput" name="aihe">
+                <option value="">Aihe</option>
+                <option>Vesivahinko</option>
+                <option>Remontti</option>
+                <option>Kiinteistöhuolto</option>
+                <option>Asbesti</option>
+                <option>Muu</option>
+              </select>
+            </label>
+
+            <div class="fChecks fField--full" aria-label="Valitse osa-alueet">
+              <label class="fCheck"><input type="checkbox" name="osaalueet" value="Vesivahinko" checked /> <span>Vesivahinko</span></label>
+              <label class="fCheck"><input type="checkbox" name="osaalueet" value="Remontti" checked /> <span>Remontti</span></label>
+              <label class="fCheck"><input type="checkbox" name="osaalueet" value="Kiinteistöhuolto" checked /> <span>Kiinteistöhuolto</span></label>
+              <label class="fCheck"><input type="checkbox" name="osaalueet" value="Asbesti" /> <span>Asbesti</span></label>
+              <label class="fCheck"><input type="checkbox" name="osaalueet" value="Muu" /> <span>Muu</span></label>
+            </div>
+
+            <label class="fField fField--full">
+              <span class="fLabel">Viesti</span>
+              <textarea class="fInput fTextarea" name="viesti" placeholder="Viesti" rows="5" required></textarea>
+            </label>
+
+            <button class="fSubmit" type="submit">Lähetä</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Footer/alaosa saman osion sisällä (kuvan fiilis) -->
+    <footer class="siteFooter" id="alapalkki2">
+      <div class="siteFooter__inner">
+        <div class="siteFooter__cols">
+          <div class="footCol">
+            <div class="footCol__title">Palvelut</div>
+            <ul class="footList">
+              <li><a href="#kiinteistohuolto">Kiinteistöhuolto</a></li>
+              <li><a href="#saneeraustyot">Korjauspalvelut</a></li>
+              <li><a href="#sahkotyot">Sähkötyöt</a></li>
+              <li><a href="#kylmalaitetyot">LVI-palvelut</a></li>
+              <li><a href="#asbestityot">Asbestityöt</a></li>
+            </ul>
+          </div>
+
+          <div class="footCol">
+            <div class="footCol__title">Yhteystiedot</div>
+            <div class="footContact">
+              <a class="footRow" href="tel:+358403797039"><span class="footIcon" aria-hidden="true">📞</span><span>040 379 7039</span></a>
+              <div class="footPerson">
+                <div class="footPerson__name">Jarkko Ahlholm</div>
+                <div class="footPerson__role">Toimitusjohtaja</div>
+                <a class="footRow" href="tel:+358408770980"><span class="footIcon" aria-hidden="true">📞</span><span>040 877 0980</span></a>
+                <a class="footRow" href="mailto:jarkko.ahlholm@jokilaaksonjelppi.fi"><span class="footIcon" aria-hidden="true">✉️</span><span>jarkko.ahlholm@jokilaaksonjelppi.fi</span></a>
+              </div>
+              <div class="footPerson">
+                <div class="footPerson__name">Marko Järvinen</div>
+                <div class="footPerson__role">Sähkö &amp; kylmä</div>
+                <a class="footRow" href="tel:+358401874069"><span class="footIcon" aria-hidden="true">⚡</span><span>040 187 4069</span></a>
+                <a class="footRow" href="mailto:marko.jarvinen@jokilaaksonjelppi.fi"><span class="footIcon" aria-hidden="true">✉️</span><span>marko.jarvinen@jokilaaksonjelppi.fi</span></a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="footerBanner">
+          <div class="footerBanner__title">Olemme tukeneet lasten ja nuorten harrastamista</div>
+          <a class="footerBanner__link" href="#" aria-label="Lue yhteistyöuutisemme">Lue yhteistyöuutisemme <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="footerBottom">
+          <a class="footerBottom__link" href="#">Sähköinen asiointi / Laskutus</a>
+          <span class="footerBottom__dot" aria-hidden="true">•</span>
+          <span class="footerBottom__copy">© Jokilaakson Jelppi Oy</span>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+</body>
+<script>
+(() => {
+  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const GLOBAL_DURATION = 2200; // kaikki numerot päättyvät samaan aikaan
+
+  const easeOutQuint = (t) => 1 - Math.pow(1 - t, 5);
+
+  function animateNumber(el, { from, to, duration = 1100, suffix = '' }) {
+    if (prefersReduced) {
+      el.textContent = `${to}${suffix}`;
+      return;
+    }
+
+    const start = performance.now();
+    const dir = to >= from ? 1 : -1;
+
+    function frame(now) {
+      const p = Math.min(1, (now - start) / duration);
+      const e = easeOutQuint(p);
+      const current = Math.round(from + (to - from) * e);
+      el.textContent = `${current}${suffix}`;
+      if (p < 1) requestAnimationFrame(frame);
+    }
+
+    requestAnimationFrame(frame);
+  }
+
+  function run(el) {
+    if (el.dataset.ran === '1') return;
+    el.dataset.ran = '1';
+
+    const to = Number(el.dataset.to);
+    let from = Number(el.dataset.from);
+    const suffix = el.dataset.suffix || '';
+
+    // Jos data-from on 2026, mutta koneen vuosi on isompi (tulevaisuudessa), käytä sitä aloitukseen.
+    if (!Number.isNaN(from) && from === 2026) {
+      const y = new Date().getFullYear();
+      if (y > from) from = y;
+    }
+
+    animateNumber(el, { from, to, duration: GLOBAL_DURATION, suffix });
+  }
+
+  const targets = Array.from(document.querySelectorAll('.statNum[data-to]'));
+  if (!targets.length) return;
+
+  const io = new IntersectionObserver((entries) => {
+    const visible = entries.filter(e => e.isIntersecting).map(e => e.target);
+    if (!visible.length) return;
+
+    // käynnistä kaikki näkyvät samassa framessa
+    requestAnimationFrame(() => {
+      visible.forEach(el => run(el));
+    });
+
+    visible.forEach(el => io.unobserve(el));
+  }, { threshold: 0.35 });
+
+  targets.forEach(t => io.observe(t));
+})();
+</script>
+</html>
