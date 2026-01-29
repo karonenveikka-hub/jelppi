@@ -54,6 +54,12 @@ body {
   text-decoration: none;
 }
 
+.topbar__logoImg {
+  height: 42px;
+  width: auto;
+  display: block;
+}
+
 .topbar__nav {
   display: flex;
   justify-content: center;
@@ -167,7 +173,7 @@ body {
 }
 
 .hero__badge {
-  height: clamp(38px, 6vw, 56px);
+  height: clamp(48px, 7vw, 66px);
   width: auto;
   background: #ffffff;
   padding: 6px 10px;
